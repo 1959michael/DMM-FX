@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMMFX投資ガイド - FX取引で資産運用を始めよう</title>
+    <meta name="description" content="DMMFX（DMM.com証券）でのFX取引を始める方法、特徴、メリットを詳しく解説。初心者向けの投資ガイドサイトです。">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">DMMFX投資ガイド</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home">ホーム</a></li>
+                    <li><a href="#features">特徴</a></li>
+                    <li><a href="#guide">始め方</a></li>
+                    <li><a href="#about">サイトについて</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ヒーローセクション -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>DMMFXで始める資産運用</h2>
+                <p>初心者でも安心してFX取引を始められる環境をご提供</p>
+                <a href="#features" class="cta-button">特徴を見る</a>
+            </div>
+        </section>
+
+        <!-- DMMFXの特徴セクション -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <h2>DMMFXの特徴</h2>
+                <div class="features-grid">
+                    <!-- 特徴1 -->
+                    <article class="feature-card">
+                        <div class="feature-icon">💰</div>
+                        <div class="feature-content">
+                            <h3>業界最狭水準のスプレッド</h3>
+                            <p>USD/JPYスプレッド0.2銭原則固定（例外あり）で、取引コストを抑えられます。</p>
+                        </div>
+                    </article>
+
+                    <!-- 特徴2 -->
+                    <article class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <div class="feature-content">
+                            <h3>使いやすい取引ツール</h3>
+                            <p>PC・スマホ・タブレット対応の直感的な取引プラットフォームを提供。</p>
+                        </div>
+                    </article>
+
+                    <!-- 特徴3 -->
+                    <article class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <div class="feature-content">
+                            <h3>安心のサポート体制</h3>
+                            <p>24時間サポート（土日除く）で初心者の方も安心して取引できます。</p>
+                        </div>
+                    </article>
+
+                    <!-- 特徴4 -->
+                    <article class="feature-card">
+                        <div class="feature-icon">🎁</div>
+                        <div class="feature-content">
+                            <h3>充実のキャンペーン</h3>
+                            <p>新規口座開設キャンペーンなど、お得な特典を定期的に実施。</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- DMMFXアフィリエイトリンク -->
+                <div class="affiliate-section">
+                    <h3>DMMFXで口座開設する</h3>
+                    <p>今なら新規口座開設キャンペーン実施中！</p>
+                    <div class="affiliate-link">
+                        <a href="[ここにDMMFXのアフィリエイトリンクを挿入]" 
+                           class="dmmfx-button" 
+                           target="_blank" 
+                           rel="nofollow">
+                            DMMFX公式サイトで口座開設
+                        </a>
+                    </div>
+                    <p class="affiliate-notice">
+                        ※当サイトはDMMFXのアフィリエイトプログラムに参加しています。リンクを通じて口座開設いただいた場合、当サイトに紹介料が支払われることがあります。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 始め方ガイドセクション -->
+        <section id="guide" class="guide-section">
+            <div class="container">
+                <h2>FX取引の始め方</h2>
+                <div class="guide-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>口座開設申込</h3>
+                            <p>DMMFXの公式サイトから口座開設を申し込みます。必要書類をアップロードして本人確認を行います。</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>入金・取引開始</h3>
+                            <p>口座開設完了後、取引資金を入金して実際のFX取引を開始できます。</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>取引ツール活用</h3>
+                            <p>PC版・スマホ版の取引ツールを使って、いつでもどこでも取引が可能です。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 再度アフィリエイトリンク -->
+                <div class="guide-cta">
+                    <h3>今すぐDMMFXを始める</h3>
+                    <div class="affiliate-link">
+                        <a href="[ここにDMMFXのアフィリエイトリンクを挿入]" 
+                           class="dmmfx-button large" 
+                           target="_blank" 
+                           rel="nofollow">
+                            無料で口座開設する
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- サイトについてセクション -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>このサイトについて</h2>
+                <div class="about-content">
+                    <p>当サイトは、FX取引に興味のある方に向けて、DMMFXの特徴やメリットを分かりやすく解説することを目的としています。</p>
+                    <p>投資判断は自己責任で行い、余裕資金での取引を心がけてください。</p>
+                    
+                    <div class="disclosure">
+                        <h3>アフィリエイトについて</h3>
+                        <p>当サイトはDMMFXのアフィリエイトプログラムに参加しています。当サイトのリンクを通じて口座開設いただいた場合、当サイトに紹介料が支払われることがあります。</p>
+                    </div>
+
+                    <div class="risk-warning">
+                        <h3>⚠️ 投資に関するリスク</h3>
+                        <p>FX取引は元本や利益を保証するものではありません。相場の変動により損失が生じる可能性があります。取引前には必ずリスクを理解し、余裕資金での投資を行ってください。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>サイト情報</h3>
+                    <ul>
+                        <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
+                        <li><a href="#contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>FX関連情報</h3>
+                    <ul>
+                        <li><a href="#basics">FX基礎知識</a></li>
+                        <li><a href="#tools">取引ツール</a></li>
+                        <li><a href="#risk">リスク管理</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DMMFX投資ガイド. All rights reserved.</p>
+                <p class="disclaimer">投資は自己責任で行ってください。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - DMMFX投資ガイド</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">DMMFX投資ガイド</a></h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html#home">ホーム</a></li>
+                    <li><a href="index.html#features">特徴</a></li>
+                    <li><a href="index.html#guide">始め方</a></li>
+                    <li><a href="index.html#about">サイトについて</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main style="margin-top: 70px;">
+        <section class="privacy-policy" style="padding: 80px 0; background: #fff;">
+            <div class="container">
+                <h1 style="text-align: center; font-size: 2.5rem; margin-bottom: 50px; color: #1e3a8a;">プライバシーポリシー</h1>
+                
+                <div style="max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                    <p style="margin-bottom: 30px; color: #666;">
+                        当サイト「DMMFX投資ガイド」（以下、「当サイト」）では、ユーザーの個人情報の取扱いについて、以下のとおりプライバシーポリシーを定めます。
+                    </p>
+
+                    <h2 style="color: #1e3a8a; margin: 40px 0 20px 0; font-size: 1.5rem;">1. 個人情報の収集について</h2>
+                    <p style="margin-bottom: 20px; color: #666;">
+                        当サイトでは、お問い合わせフォームやコメント機能をご利用いただく際に、お名前、メールアドレス等の個人情報をお伺いする場合があります。これらの個人情報は、お客様の同意なく第三者に開示することはありません。
+                    </p>
+
+                    <h2 style="color: #1e3a8a; margin: 40px 0 20px 0; font-size: 1.5rem;">2. アフィリエイトプログラムについて</h2>
+                    <p style="margin-bottom: 20px; color: #666;">
+                        当サイトは、DMMFXのアフィリエイトプログラムの参加者です。第三者がコンテンツおよび宣伝を提供し、訪問者から直接情報を収集し、訪問者のブラウザにCookieを設定したりこれを認識したりする場合があります。
+                    </p>
+                    <p style="margin-bottom: 20px; color: #666; font-weight: bold;">
+                        ※当サイトはDMMFXのアフィリエイトプログラムに参加しており、適格な口座開設により収入を得ています。
+                    </p>
+
+                    <div style="background: #fef2f2; padding: 20px; border-radius: 10px; margin: 20px 0; border: 1px solid #ef4444;">
+                        <p style="margin: 0; color: #b91c1c; font-weight: bold;">
+                            ⚠️ 投資リスクについて：FX取引は元本や利益を保証するものではありません。相場の変動により損失が生じる可能性があります。投資は余裕資金で行い、リスクを十分理解した上で取引してください。
+                        </p>
+                    </div>
+
+                    <h2 style="color: #1e3a8a; margin: 40px 0 20px 0; font-size: 1.5rem;">3. お問い合わせ</h2>
+                    <p style="margin-bottom: 20px; color: #666;">
+                        本ポリシーに関するお問い合わせは、下記の連絡先までお願いいたします。
+                    </p>
+                    <div style="background: #f8fafc; padding: 20px; border-radius: 10px; margin-bottom: 30px; border: 1px solid #3b82f6;">
+                        <p style="margin: 0; color: #666;">
+                            サイト名：DMMFX投資ガイド<br>
+                            メールアドレス：contact@dmmfx-guide.com<br>
+                            運営者：[運営者名]
+                        </p>
+                    </div>
+
+                    <p style="text-align: right; color: #999; font-size: 0.9rem;">
+                        制定日：2024年1月1日<br>
+                        最終更新日：2024年1月1日
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>サイト情報</h3>
+                    <ul>
+                        <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
+                        <li><a href="#contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>FX関連情報</h3>
+                    <ul>
+                        <li><a href="#basics">FX基礎知識</a></li>
+                        <li><a href="#tools">取引ツール</a></li>
+                        <li><a href="#risk">リスク管理</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DMMFX投資ガイド. All rights reserved.</p>
+                <p class="disclaimer">投資は自己責任で行ってください。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+// スムーズスクロール機能
+document.addEventListener('DOMContentLoaded', function() {
+    // ナビゲーションリンクのスムーズスクロール
+    const navLinks = document.querySelectorAll('a[href^="#"]');
+    
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            const targetId = this.getAttribute('href');
+            const targetSection = document.querySelector(targetId);
+            
+            if (targetSection) {
+                const headerHeight = document.querySelector('.navbar').offsetHeight;
+                const targetPosition = targetSection.offsetTop - headerHeight;
+                
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+    
+    // スクロール時のヘッダー背景変更
+    const navbar = document.querySelector('.navbar');
+    
+    window.addEventListener('scroll', function() {
+        if (window.scrollY > 100) {
+            navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+            navbar.style.backdropFilter = 'blur(10px)';
+        } else {
+            navbar.style.background = '#fff';
+            navbar.style.backdropFilter = 'none';
+        }
+    });
+    
+    // DMMFXアフィリエイトリンクのクリック追跡
+    const affiliateLinks = document.querySelectorAll('.dmmfx-button');
+    affiliateLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            console.log('DMMFXアフィリエイトリンクがクリックされました:', this.textContent);
+        });
+    });
+    
+    // ページ読み込み完了時のアニメーション
+    const heroContent = document.querySelector('.hero-content');
+    if (heroContent) {
+        heroContent.style.opacity = '0';
+        heroContent.style.transform = 'translateY(30px)';
+        
+        setTimeout(() => {
+            heroContent.style.transition = 'opacity 1s ease, transform 1s ease';
+            heroContent.style.opacity = '1';
+            heroContent.style.transform = 'translateY(0)';
+        }, 300);
+    }
+});
+
+// ページ読み込み時のローディング効果
+window.addEventListener('load', function() {
+    document.body.style.opacity = '0';
+    document.body.style.transition = 'opacity 0.5s ease';
+    
+    setTimeout(() => {
+        document.body.style.opacity = '1';
+    }, 100);
+});
+/* リセットCSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ヘッダー */
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #1e3a8a;
+}
+
+/* ヒーローセクション */
+.hero {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    color: white;
+    padding: 150px 0 100px;
+    text-align: center;
+    margin-top: 70px;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #ef4444;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+}
+
+.cta-button:hover {
+    background: #dc2626;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.4);
+}
+
+/* 特徴セクション */
+.features-section {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.features-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #1e3a8a;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.feature-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    border-color: #3b82f6;
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.feature-content h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #1e3a8a;
+}
+
+.feature-content p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* アフィリエイトセクション */
+.affiliate-section {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 40px;
+    border: 2px solid #3b82f6;
+}
+
+.affiliate-section h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #1e3a8a;
+}
+
+.affiliate-section p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #475569;
+}
+
+.affiliate-link {
+    margin: 25px 0;
+}
+
+.dmmfx-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+    padding: 18px 35px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.dmmfx-button:hover {
+    background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(239, 68, 68, 0.4);
+}
+
+.dmmfx-button.large {
+    padding: 20px 40px;
+    font-size: 1.3rem;
+}
+
+.affiliate-notice {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-top: 15px;
+    font-style: italic;
+}
+
+/* ガイドセクション */
+.guide-section {
+    padding: 80px 0;
+    background: #f8fafc;
+}
+
+.guide-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #1e3a8a;
+}
+
+.guide-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.step-number {
+    background: linear-gradient(135deg, #3b82f6 0%, #1e3a8a 100%);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.step-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #1e3a8a;
+}
+
+.step-content p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.guide-cta {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.guide-cta h3 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #1e3a8a;
+}
+
+/* サイトについてセクション */
+.about-section {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.about-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #1e3a8a;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.disclosure {
+    background: #e0f2fe;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 40px 0;
+    text-align: left;
+    border: 1px solid #0284c7;
+}
+
+.disclosure h3 {
+    color: #0284c7;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.disclosure p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #0369a1;
+}
+
+.risk-warning {
+    background: #fef2f2;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 40px 0;
+    text-align: left;
+    border: 1px solid #ef4444;
+}
+
+.risk-warning h3 {
+    color: #dc2626;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.risk-warning p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #b91c1c;
+}
+
+/* フッター */
+footer {
+    background: #1e3a8a;
+    color: #e2e8f0;
+    padding: 50px 0 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-section h3 {
+    margin-bottom: 20px;
+    color: #60a5fa;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #60a5fa;
+}
+
+.footer-bottom {
+    border-top: 1px solid #334155;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #94a3b8;
+    margin-bottom: 5px;
+}
+
+.footer-bottom .disclaimer {
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+/* レスポンシブデザイン */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+    }
+    
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    
+    .hero-content p {
+        font-size: 1rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .step {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero {
+        padding: 120px 0 80px;
+    }
+    
+    .features-section,
+    .guide-section,
+    .about-section {
+        padding: 60px 0;
+    }
+    
+    .feature-card,
+    .affiliate-section,
+    .guide-cta {
+        padding: 20px;
+    }
+    
+    .dmmfx-button {
+        padding: 15px 25px;
+        font-size: 1rem;
+    }
+    
+    .dmmfx-button.large {
+        padding: 18px 30px;
+        font-size: 1.1rem;
+    }
+}
+
+/* スクロール時のスムーズな動作 */
+html {
+    scroll-behavior: smooth;
+}
+
+/* フォーカス時のアクセシビリティ */
+a:focus,
+button:focus {
+    outline: 2px solid #3b82f6;
+    outline-offset: 2px;
+}
+3. script.js を作成
+同じ方法で script.js ファイルを作成し、以下をコピー&ペースト:
+
+// スムーズスクロール機能
+document.addEventListener('DOMContentLoaded', function() {
+    // ナビゲーションリンクのスムーズスクロール
+    const navLinks = document.querySelectorAll('a[href^="#"]');
+    
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            const targetId = this.getAttribute('href');
+            const targetSection = document.querySelector(targetId);
+            
+            if (targetSection) {
+                const headerHeight = document.querySelector('.navbar').offsetHeight;
+                const targetPosition = targetSection.offsetTop - headerHeight;
+                
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+    
+    // スクロール時のヘッダー背景変更
+    const navbar = document.querySelector('.navbar');
+    
+    window.addEventListener('scroll', function() {
+        if (window.scrollY > 100) {
+            navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+            navbar.style.backdropFilter = 'blur(10px)';
+        } else {
+            navbar.style.background = '#fff';
+            navbar.style.backdropFilter = 'none';
+        }
+    });
+    
+    // DMMFXアフィリエイトリンクのクリック追跡
+    const affiliateLinks = document.querySelectorAll('.dmmfx-button');
+    affiliateLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            console.log('DMMFXアフィリエイトリンクがクリックされました:', this.textContent);
+        });
+    });
+    
+    // ページ読み込み完了時のアニメーション
+    const heroContent = document.querySelector('.hero-content');
+    if (heroContent) {
+        heroContent.style.opacity = '0';
+        heroContent.style.transform = 'translateY(30px)';
+        
+        setTimeout(() => {
+            heroContent.style.transition = 'opacity 1s ease, transform 1s ease';
+            heroContent.style.opacity = '1';
+            heroContent.style.transform = 'translateY(0)';
+        }, 300);
+    }
+});
+
+// ページ読み込み時のローディング効果
+window.addEventListener('load', function() {
+    document.body.style.opacity = '0';
+    document.body.style.transition = 'opacity 0.5s ease';
+    
+    setTimeout(() => {
+        document.body.style.opacity = '1';
+    }, 100);
+});
+4. privacy-policy.html を作成
+同じ方法で privacy-policy.html ファイルを作成し、以下をコピー&ペースト:
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - DMMFX投資ガイド</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">DMMFX投資ガイド</a></h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html#home">ホーム</a></li>
+                    <li><a href="index.html#features">特徴</a></li>
+                    <li><a href="index.html#guide">始め方</a></li>
+                    <li><a href="index.html#about">サイトについて</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main style="margin-top: 70px;">
+        <section class="privacy-policy" style="padding: 80px 0; background: #fff;">
+            <div class="container">
+                <h1 style="text-align: center; font-size: 2.5rem; margin-bottom: 50px; color: #1e3a8a;">プライバシーポリシー</h1>
+                
+                <div style="max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                    <p style="margin-bottom: 30px; color: #666;">
+                        当サイト「DMMFX投資ガイド」（以下、「当サイト」）では、ユーザーの個人情報の取扱いについて、以下のとおりプライバシーポリシーを定めます。
+                    </p>
+
+                    <h2 style="color: #1e3a8a; margin: 40px 0 20px 0; font-size: 1.5rem;">1. 個人情報の収集について</h2>
+                    <p style="margin-bottom: 20px; color: #666;">
+                        当サイトでは、お問い合わせフォームやコメント機能をご利用いただく際に、お名前、メールアドレス等の個人情報をお伺いする場合があります。これらの個人情報は、お客様の同意なく第三者に開示することはありません。
+                    </p>
+
+                    <h2 style="color: #1e3a8a; margin: 40px 0 20px 0; font-size: 1.5rem;">2. アフィリエイトプログラムについて</h2>
+                    <p style="margin-bottom: 20px; color: #666;">
+                        当サイトは、DMMFXのアフィリエイトプログラムの参加者です。第三者がコンテンツおよび宣伝を提供し、訪問者から直接情報を収集し、訪問者のブラウザにCookieを設定したりこれを認識したりする場合があります。
+                    </p>
+                    <p style="margin-bottom: 20px; color: #666; font-weight: bold;">
+                        ※当サイトはDMMFXのアフィリエイトプログラムに参加しており、適格な口座開設により収入を得ています。
+                    </p>
+
+                    <div style="background: #fef2f2; padding: 20px; border-radius: 10px; margin: 20px 0; border: 1px solid #ef4444;">
+                        <p style="margin: 0; color: #b91c1c; font-weight: bold;">
+                            ⚠️ 投資リスクについて：FX取引は元本や利益を保証するものではありません。相場の変動により損失が生じる可能性があります。投資は余裕資金で行い、リスクを十分理解した上で取引してください。
+                        </p>
+                    </div>
+
+                    <h2 style="color: #1e3a8a; margin: 40px 0 20px 0; font-size: 1.5rem;">3. お問い合わせ</h2>
+                    <p style="margin-bottom: 20px; color: #666;">
+                        本ポリシーに関するお問い合わせは、下記の連絡先までお願いいたします。
+                    </p>
+                    <div style="background: #f8fafc; padding: 20px; border-radius: 10px; margin-bottom: 30px; border: 1px solid #3b82f6;">
+                        <p style="margin: 0; color: #666;">
+                            サイト名：DMMFX投資ガイド<br>
+                            メールアドレス：contact@dmmfx-guide.com<br>
+                            運営者：[運営者名]
+                        </p>
+                    </div>
+
+                    <p style="text-align: right; color: #999; font-size: 0.9rem;">
+                        制定日：2024年1月1日<br>
+                        最終更新日：2024年1月1日
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>サイト情報</h3>
+                    <ul>
+                        <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
+                        <li><a href="#contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>FX関連情報</h3>
+                    <ul>
+                        <li><a href="#basics">FX基礎知識</a></li>
+                        <li><a href="#tools">取引ツール</a></li>
+                        <li><a href="#risk">リスク管理</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DMMFX投資ガイド. All rights reserved.</p>
+                <p class="disclaimer">投資は自己責任で行ってください。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
